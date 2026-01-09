@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Untuk Kamu 🤍</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="opening">
+
+<audio id="music">
+    <source src="lagu2.mpeg" type="audio/mpeg">
+</audio>
+
+<div class="open-card fade-slow">
+    <p class="small-text">Untuk seseorang yang paling berarti</p>
+    <h1>Selamat Ulang Tahun ❤️</h1>
+    <p>
+        Ada cerita kecil yang ingin aku bagikan.<br>
+        Tentang kita.
+    </p>
+
+    <button class="btn" onclick="mulai()">
+        Masuk ke Cerita Kita →
+    </button>
+</div>
+
+<script>
+const music = document.getElementById("music");
+
+function mulai() {
+    music.play().catch(() => {});
+    localStorage.setItem("musicTime", music.currentTime);
+
+    setTimeout(() => {
+        window.location.href = "kenangan.html";
+    }, 300);
+}
+
+</script>
+<div class="flowers">
+    <span>🌻</span>
+    <span>🌻</span>
+    <span>🌻</span>
+    <span>🌻</span>
+    <span>🌻</span>
+    <span>🌻</span>
+</div>
+
+</body>
+</html>

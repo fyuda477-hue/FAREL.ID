@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hallo Sayangg Selamat Datang Di Web Sederhanaku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="music">
+    <source src="lagu2.mpeg" type="audio/mpeg">
+</audio>
+
+<header class="fade-up">
+    <h1>hallo sayangg selamat datang di web sederhanaku</h1>
+    <p> mungkin ini hanya web sederhana yang tiada harganya<br>
+        tapi ada Hal-hal yang selalu kuingat</p>
+</header>
+
+<section class="timeline fade-up">
+    <div class="item">
+        <h3>🥺 Awal Bertemu</h3>
+        <p>
+            Kita bertemu tanpa rencana.<br>
+            aku kira pertemuan kita hanya sebatas kenal saja, tidak kusangka sampe sampai sejauh ini.
+            pada awalnya semua berjalan biasa saja, tapi setiap detik, menit, jam, hari, bulan,
+            aku merasa ada yang berbeda dalam hatiku.
+        </p>
+    </div>
+
+    <div class="item">
+        <h3>🤍 Proses</h3>
+        <p>
+            Tidak selalu mudah,<br>
+            tapi saya memberanikan diri untuk mengungkapkan isi hatiku, mesti ada rasa dagdigdug,
+            tapi tetap kupaksakan entah apa hasilnyaa.
+            tidak kusangka tepat tanggal 18-12-2024 jdi hari paling bahagia untuk saya, 
+            dimana saya mendapatkan cintaa yang ku mau, tanpa paksaan maupun terpaksa. 
+        </p>
+    </div>
+
+    <div class="item">
+        <h3>🎂 Hari Ini 27-01-2026</h3>
+        <p>
+            Adalah jadi hari bahagianya sayangg.<br>
+            dimana hari ini adalah, hari dimana malaikat surga, melahirkan bidadari tak bersayap,
+            yang bernama (NAIMATUL JANNAH), seseorang perempuan hebat yang di lahirkan oleh perempuan hebat juga.
+            semoga di umur sayangg yang ke-20 tahun ini, bisa membanggakan keluarga, jadi orang yang berguna,sehatt selalu,
+            panjang umur, dilancarkan rezekinya, dilancarkan kuliahnyaa, dannnn, jangn sering sering badmood ya sayangggku❤️❤️❤️❤️❤️
+        </p>
+    </div>
+</section>
+
+<!-- GALERI FOTO -->
+<section class="gallery fade-up">
+    <img src="g1.jpeg" alt="Kenangan 1">
+    <img src="g2.jpeg" alt="Kenangan 2">
+    <img src="g3.jpeg" alt="Kenangan 3">
+</section>
+
+<div class="center fade-up">
+    <a href="surat.html" class="btn">
+        Lanjutkan →
+    </a>
+</div>
+
+<script>
+const music = document.getElementById("music");
+
+music.currentTime = parseFloat(localStorage.getItem("musicTime")) || 0;
+music.play().catch(() => {});
+
+setInterval(() => {
+    localStorage.setItem("musicTime", music.currentTime);
+}, 400);
+</script>
+<div class="flowers">
+    <span>🌻</span>
+    <span>🌻</span>
+    <span>🌻</span>
+    <span>🌻</span>
+    <span>🌻</span>
+    <span>🌻</span>
+</div>
+</body>
+</html>

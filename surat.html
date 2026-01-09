@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Untuk Kamu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="letter-page">
+
+<audio id="music">
+    <source src="lagu2.mpeg" type="audio/mpeg">
+</audio>
+
+<div class="letter-box fade-slow">
+    <h2>Hai kamu…</h2>
+
+    <p>
+        Terima kasih sudah hadir di hidupku.<br>
+        Terima kasih sudah memilih tetap ada.
+    </p>
+
+    <p>
+        Aku mungkin tidak sempurna,<br>
+        tapi aku selalu berusaha jadi yang terbaik.
+    </p>
+
+    <p>
+        semoga kita selalu bersama kedepanya.<br>
+        tetap jadi jannah yang saya kenal ya sayangggku❤️❤️❤️❤️❤️
+
+    </p>
+
+    <p class="end">
+        Selamat ulang tahun<br>
+          sayangggku❤️❤️❤️❤️❤️.
+    </p>
+</div>
+
+<script>
+const music = document.getElementById("music");
+
+music.currentTime = parseFloat(localStorage.getItem("musicTime")) || 0;
+music.play().catch(() => {});
+
+setInterval(() => {
+    localStorage.setItem("musicTime", music.currentTime);
+}, 400);
+
+</script>
+<div class="flowers">
+    <span>🌻</span>
+    <span>🌻</span>
+    <span>🌻</span>
+    <span>🌻</span>
+    <span>🌻</span>
+    <span>🌻</span>
+</div>
+
+</body>
+</html>
